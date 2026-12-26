@@ -5,13 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Narco</title>
   <link rel="icon" href="data:," />
-  <!-- L'écran de chargement (docs/13-options.md) : écrit ici pour s'afficher avant le code du jeu. -->
-  <style>#chargement{z-index:100;color:#ffebc1;background:linear-gradient(#120b22 0 45%,#3a1440 75%,#7a2750);flex-direction:column;justify-content:center;align-items:center;font:700 2.2vh ui-monospace,Consolas,monospace;transition:opacity .35s;display:flex;position:fixed;inset:0}#chargement.fini{opacity:0;pointer-events:none}#chargement p{letter-spacing:.02em;text-shadow:0 .06em #ff5d6c;align-items:center;margin:0 0 5vh;font:italic 900 13vh/1 Arial Black,Impact,sans-serif;display:flex}#chargement p:before{content:"";background:linear-gradient(90deg,#ff5d6c 0 26%,#0000 0 37%,#ff996c 0 63%,#0000 0 74%,#ffcc72 0);width:.75em;height:.72em;margin-right:.22em;transform:skew(-14deg)}#chargement div{box-sizing:border-box;background:#110c1e;border:.3vh solid #66e8cd;width:62vh;height:2.6vh;padding:.4vh}#chargement i{background:linear-gradient(90deg,#ff5d6c,#ff996c 50%,#ffcc72);width:0;height:100%;transition:width .15s linear;display:block}#chargement b{color:#66e8cd;margin-top:2vh}</style>
-  <script type="module" crossorigin src="/narco/assets/index-C5Mh3vwx.js"></script>
-  <link rel="stylesheet" crossorigin href="/narco/assets/index-BiToODyk.css">
+  <script type="module" crossorigin src="/narco/assets/index-UqmMy_s7.js"></script>
+  <link rel="stylesheet" crossorigin href="/narco/assets/index-Beiu0WTF.css">
 </head>
 <body>
   <div id="jeu"></div>
-  <div id="chargement" role="status" aria-label="Chargement"><p>NARCO</p><div><i></i></div><b>0 %</b></div>
+  <!-- L'écran de chargement (archive « Narco_86_Chargement », docs/13-options.md) : écrit ici pour s'afficher avant le code du jeu. -->
+  <div id="chargement" role="progressbar" aria-label="Chargement" aria-valuenow="0" data-n="0">
+    <div>
+      <i class="etoile" style="--x: 134; --y: 78; --d: 4.2s; --o: 0.39"></i>
+      <i class="etoile" style="--x: 495; --y: 21; --d: 5.4s; --o: 0.27"></i>
+      <i class="etoile" style="--x: 980; --y: 139; --d: 7.1s; --o: 0.75"></i>
+      <i class="etoile" style="--x: 653; --y: 49; --d: 4.75s; --o: 0.48"></i>
+      <i class="etoile" style="--x: 48; --y: 321; --d: 5.89s; --o: 0.65"></i>
+      <i class="etoile" style="--x: 967; --y: 260; --d: 6.6s; --o: 0.04"></i>
+      <i class="etoile" style="--x: 324; --y: 77; --d: 5s; --o: 0.82"></i>
+      <i class="balise" style="--x: 298; --y: 486; --o: 0.26"></i>
+      <i class="balise" style="--x: 329; --y: 486; --o: 0.26"></i>
+      <i class="balise" style="--x: 217; --y: 516; --o: 0.75"></i>
+      <i class="balise" style="--x: 538; --y: 533; --o: 0.5"></i>
+      <i class="balise" style="--x: 569; --y: 532; --o: 0.5"></i>
+      <i class="balise" style="--x: 650; --y: 552; --o: 0.75"></i>
+      <i class="balise" style="--x: 126; --y: 556; --o: 0.22"></i>
+      <i class="eau"></i><i class="feux"></i><i class="ombre"></i><i class="titre"></i>
+      <i class="reflet" style="--x: 139; --y: 118; --o: 0.05; --k: 0.97"></i>
+      <i class="reflet" style="--x: 790; --y: 116; --o: 0.424; --k: 0.74"></i>
+      <i class="reflet" style="--x: 630; --y: 287; --o: 0.723; --k: 0.63"></i>
+      <i class="reflet" style="--x: 907; --y: 155; --o: 0.9; --k: 0.38"></i>
+      <i class="cadre"></i><i class="plein"></i><i class="pointe"></i><i class="libelle"></i><i class="bandes"></i><i class="chiffres"></i>
+    </div>
+  </div>
 </body>
 </html>
